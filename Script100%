@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/martynenkoartem05/a32eb33fbc3e6b0004d36c22f0294417/raw"))()
